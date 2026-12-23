@@ -24,7 +24,7 @@ install:
   cursor: npx skills add AL-Global-Org/martllm --skill uberllm -a cursor -y
 agents: [claude-code, codex, cursor]
 requires: ["a MartLLM API key (prepaid, no free tier)"]
-cost: "What the underlying provider charged, no MartLLM fee on requests; prepaid credit"
+cost: "The price shown before the call, no fee on top of it; prepaid credit"
 useWhen:
   - An agent must generate or transcribe media and the spend has to be bounded first
 notFor:
